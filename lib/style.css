@@ -41,8 +41,8 @@
   --blue: #82a9f5;
   --green: #5CE65C;
 
-  /* Reduzido de 800px para 700px — ~65–70 chars/linha, faixa ideal de leitura */
-  --content-width: 700px;
+  /* 800px — ~65–70 chars/linha, faixa ideal de leitura */
+  --content-width: 800px;
 
   /* Variáveis de leitura */
   --reading-lh: 1.65;   /* era 1.5 — mais respiro entre linhas */
