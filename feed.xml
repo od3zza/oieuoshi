@@ -5,8 +5,15 @@
     <link>https://oieuoshi.vercel.app</link>
     <description>o jardim digital e caótico de um designer multidisciplinar</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 27 Apr 2026 11:08:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 04 May 2026 11:08:21 +0000</lastBuildDate>
     <atom:link href="https://oieuoshi.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Acho que sou maníaco</title>
+      <link>https://oieuoshi.vercel.app/blog/misc/acho-que-sou-maniaco</link>
+      <guid>https://oieuoshi.vercel.app/blog/misc/acho-que-sou-maniaco</guid>
+      <description>Acho que sou maníaco - Misc - Uoshi ← blog Acho que sou maníaco misc 🗂️ Nota: Possivelmente, dependendo do dispositivo que você estiver lendo esse texto, algumas palavras em inglês pode aparecer com hifenização errada, pois a configuração dessa página está apenas para o português. Okay? Vamos lá. Ac…</description>
+      <pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Santo amaro</title>
       <link>https://oieuoshi.vercel.app/blog/contos/santo-amaro</link>
@@ -348,13 +355,6 @@
       <link>https://oieuoshi.vercel.app/blog/traducoes/matrix-uma-vida-menos-vazia</link>
       <guid>https://oieuoshi.vercel.app/blog/traducoes/matrix-uma-vida-menos-vazia</guid>
       <description>Matrix - Uma Vida Menos Vazia - Traduções - Uoshi ← blog Matrix - Uma Vida Menos Vazia por Ted McKeever traduções 🤓 A difícil decisão entre o conhecimento e a ignorância através da arte de Ted McKeever no universo de The Matrix das irmãs Wachowski. Recentemente publiquei um reels sobre o por que esc…</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Breve história e filosofia do Jardim Digital por Maggie Appleton (2021?)</title>
-      <link>https://oieuoshi.vercel.app/blog/traducoes/breve-historia-filosofia-jardim-digital</link>
-      <guid>https://oieuoshi.vercel.app/blog/traducoes/breve-historia-filosofia-jardim-digital</guid>
-      <description>Breve história e filosofia do Jardim Digital, por Maggie Appleton (2021?) - Traduções - Uoshi ← blog Breve história e filosofia do Jardim Digital por Maggie Appleton (2021?) traduções 🤓 Captura de tela do topo da página da postagem original. Texto original— A Brief History &amp; Ethos of the Digital Gar…</description>
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
