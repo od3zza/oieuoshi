@@ -23,6 +23,7 @@ FORMATO = {
     "ttrpg":     "ttrpg",
     "nao-durmo": "ensaio",
     "traducoes": "traducao",
+    "workflow":  "misc",
 }
 
 def extrair_titulo(conteudo):

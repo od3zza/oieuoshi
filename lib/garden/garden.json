@@ -1,10 +1,22 @@
 [
   {
+    "slug": "acho-que-sou-maniaco",
+    "title": "Acho que sou maníaco",
+    "path": "/blog/workflow/acho-que-sou-maniaco.html",
+    "format": "misc",
+    "tags": [],
+    "links": []
+  },
+  {
     "slug": "entao-ela-virou-uma-cadela",
     "title": "Então ela virou uma cadela",
     "path": "/blog/misc/entao-ela-virou-uma-cadela",
     "format": "misc",
-    "tags": ["leitura", "quadrinhos", "indie"],
+    "tags": [
+      "leitura",
+      "quadrinhos",
+      "indie"
+    ],
     "links": []
   },
   {
@@ -12,24 +24,54 @@
     "title": "Já é Setembro",
     "path": "/blog/misc/ja-e-setembro",
     "format": "misc",
-    "tags": ["arte digital", "dump", "projetos", "programação", "p5js"],
-    "links": ["por-que-eu-codo-as-coisas", "pare-de-criar-sua-criatividade-agradece", "campo-comentarios-blog"]
+    "tags": [
+      "arte digital",
+      "dump",
+      "projetos",
+      "programação",
+      "p5js"
+    ],
+    "links": [
+      "por-que-eu-codo-as-coisas",
+      "pare-de-criar-sua-criatividade-agradece",
+      "campo-comentarios-blog"
+    ]
   },
   {
     "slug": "carta-aberta-a-quem-eu-disse-eu-te-amo",
     "title": "Carta aberta a quem eu disse eu te amo",
     "path": "/blog/misc/carta-aberta-a-quem-eu-disse-eu-te-amo",
     "format": "misc",
-    "tags": ["pessoal", "criatividade", "melancolia", "gaston bachelard", "na natureza selvagem"],
-    "links": ["somos-artistas-de-merda", "pare-de-criar-sua-criatividade-agradece", "os-millennials-mataram-a-paixao", "velhas-terras-oniricas"]
+    "tags": [
+      "pessoal",
+      "criatividade",
+      "melancolia",
+      "gaston bachelard",
+      "na natureza selvagem"
+    ],
+    "links": [
+      "somos-artistas-de-merda",
+      "pare-de-criar-sua-criatividade-agradece",
+      "os-millennials-mataram-a-paixao",
+      "velhas-terras-oniricas"
+    ]
   },
   {
     "slug": "quero-escrever-sem-escrever",
     "title": "Quero escrever sem escrever",
     "path": "/blog/misc/quero-escrever-sem-escrever",
     "format": "misc",
-    "tags": ["zines", "escrita", "criatividade", "colagem"],
-    "links": ["o-que-e-arte", "por-que-eu-codo-as-coisas", "pare-de-fazer-sua-criatividade-agradece"]
+    "tags": [
+      "zines",
+      "escrita",
+      "criatividade",
+      "colagem"
+    ],
+    "links": [
+      "o-que-e-arte",
+      "por-que-eu-codo-as-coisas",
+      "pare-de-fazer-sua-criatividade-agradece"
+    ]
   },
   {
     "slug": "luto-e-poesia",
@@ -55,7 +97,10 @@
       "jogos",
       "tecnologia"
     ],
-    "links": ["por-que-eu-codo-as-coisas", "campo-comentarios-blog"]
+    "links": [
+      "por-que-eu-codo-as-coisas",
+      "campo-comentarios-blog"
+    ]
   },
   {
     "slug": "her-odyssey-2",
