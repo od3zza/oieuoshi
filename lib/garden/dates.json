@@ -1,4 +1,14 @@
 {
+  "/blog/workflow/acho-que-sou-maniaco/index.html": { "created": "2026-04-29", "updated": "2026-05-06" }
+,
+  "/blog/workflow/campo-comentarios-blog/index.html": { "created": "2026-04-27", "updated": "2026-05-06" }
+,
+  "/blog/workflow/porque-eu-fiz-uma-extensao-pra-salvar-textos-destacados/index.html": { "created": "2026-04-27", "updated": "2026-05-06" }
+,
+  "/blog/workflow/como-conectar-um-kinect-xbox-usando-usb/index.html": { "created": "2026-04-27", "updated": "2026-05-06" }
+,
+  "/blog/workflow/por-que-eu-codo-as-coisas/index.html": { "created": "2026-04-27", "updated": "2026-05-06" }
+,
   "/blog/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
   "/blog/contos/santo-amaro/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
@@ -18,7 +28,6 @@
   "/blog/contos/nanquim/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
   "/blog/contos/sofia/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
-
 ,
   "/blog/misc/ja-e-setembro/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
@@ -28,23 +37,15 @@
 ,
   "/blog/misc/pare-de-fazer/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
-  "/blog/misc/campo-comentarios-blog/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
-,
-  "/blog/misc/porque-eu-fiz-uma-extensao-pra-salvar-textos-destacados/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
-,
   "/blog/misc/carta-aberta-a-quem-eu-disse-eu-te-amo/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
   "/blog/misc/sobre-patch-idioma-initial-d-street-stage-ppsspp/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
   "/blog/misc/os-millennials-mataram-a-paixao/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
-  "/blog/misc/como-conectar-um-kinect-xbox-usando-usb/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
-,
   "/blog/misc/entao-ela-virou-uma-cadela/index.html": { "created": "2026-03-20", "updated": "2026-04-27" }
 ,
   "/blog/misc/somos-artistas-de-merda/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
-,
-  "/blog/misc/por-que-eu-codo-as-coisas/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
   "/blog/misc/pare-de-criar-sua-criatividade-agradece/index.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
@@ -311,6 +312,4 @@
   "/blog/arquivo/2015-02-06_Um_pouco_de_arte__blá_blá_blá_e_planinhos__D.html": { "created": "2026-04-27", "updated": "2026-04-27" }
 ,
   "/blog/arquivo/2014-07-30_A_doença_da_carência.html": { "created": "2026-04-27", "updated": "2026-04-27" }
-,
-  "/blog/workflow/acho-que-sou-maniaco/index.html": { "created": "2026-04-29", "updated": "2026-05-06" }
 }
