@@ -5,14 +5,42 @@
     <link>https://oieuoshi.vercel.app</link>
     <description>o jardim digital e caótico de um designer multidisciplinar</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 04 May 2026 11:08:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 11 May 2026 12:16:01 +0000</lastBuildDate>
     <atom:link href="https://oieuoshi.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Acho que sou maníaco</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/acho-que-sou-maniaco</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/acho-que-sou-maniaco</guid>
-      <description>Acho que sou maníaco - Misc - Uoshi ← blog Acho que sou maníaco misc 🗂️ Nota: Possivelmente, dependendo do dispositivo que você estiver lendo esse texto, algumas palavras em inglês pode aparecer com hifenização errada, pois a configuração dessa página está apenas para o português. Okay? Vamos lá. Ac…</description>
+      <link>https://oieuoshi.vercel.app/blog/workflow/acho-que-sou-maniaco</link>
+      <guid>https://oieuoshi.vercel.app/blog/workflow/acho-que-sou-maniaco</guid>
+      <description>Acho que sou maníaco - Workflow - Uoshi ← blog Acho que sou maníaco workflow 🔧 Nota: Possivelmente, dependendo do dispositivo que você estiver lendo esse texto, algumas palavras em inglês pode aparecer com hifenização errada, pois a configuração dessa página está apenas para o português. Okay? Vamos…</description>
       <pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Como criei um campo de comentários para meu Blog</title>
+      <link>https://oieuoshi.vercel.app/blog/workflow/campo-comentarios-blog</link>
+      <guid>https://oieuoshi.vercel.app/blog/workflow/campo-comentarios-blog</guid>
+      <description>Como criei um campo de comentários para meu Blog - Workflow - Uoshi ← blog Como criei um campo de comentários para meu Blog workflow 🔧 Há bastante tempo venho tentando criar uma “simples” caixa de comentários para os posts do blog. O que parecia ser uma tarefa fácil acabou se tornando uma das maiore…</description>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Porque eu fiz uma extensão pra salvar textos destacados</title>
+      <link>https://oieuoshi.vercel.app/blog/workflow/porque-eu-fiz-uma-extensao-pra-salvar-textos-destacados</link>
+      <guid>https://oieuoshi.vercel.app/blog/workflow/porque-eu-fiz-uma-extensao-pra-salvar-textos-destacados</guid>
+      <description>Porque eu fiz uma extensão pra salvar textos destacados - Workflow - Uoshi ← blog Porque eu fiz uma extensão pra salvar textos destacados workflow 🔧 Antes de mais nada, esse post, sem querer, virou quase um estudo de caso :D então separei em alguns tópicos pra ficar mais fluído, mas prometo que é rá…</description>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Como conectar um Kinect XBOX usando USB</title>
+      <link>https://oieuoshi.vercel.app/blog/workflow/como-conectar-um-kinect-xbox-usando-usb</link>
+      <guid>https://oieuoshi.vercel.app/blog/workflow/como-conectar-um-kinect-xbox-usando-usb</guid>
+      <description>Como conectar um Kinect XBOX usando USB - Workflow - Uoshi ← blog Como conectar um Kinect XBOX usando USB workflow 🔧 Há algumas semanas venho me coçando pra descolar um Kinect de XBOX . Ou melhor, faz algumas semanas que eu estou nessa espécie de hiperfoco com arte digital interativa e consumindo ho…</description>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Por que eu codo as coisas?</title>
+      <link>https://oieuoshi.vercel.app/blog/workflow/por-que-eu-codo-as-coisas</link>
+      <guid>https://oieuoshi.vercel.app/blog/workflow/por-que-eu-codo-as-coisas</guid>
+      <description>Por que eu codo as coisas? - Workflow - Uoshi ← blog Por que eu codo as coisas? workflow 🔧 Originalmente publicado no Substack em Julho de 2025. I. Você já se pegou pensando no motivo de fazer isso ou aquilo ... alguma coisa que você faz sem pensar no motivo enquanto faz ? Eu nunca estudei programaç…</description>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Santo amaro</title>
@@ -85,13 +113,6 @@
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Quero escrever sem escrever</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/quero-escrever-sem-escrever</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/quero-escrever-sem-escrever</guid>
-      <description>Quero escrever sem escrever - Misc - Uoshi ← blog Quero escrever sem escrever misc 🗂️ Estou num hiperfoco com zines , é. Não é ruim, fazia um tempo que eu tava buscando novas formas de me expressar, me divertir, e que diria que bagunçar e dobrar um A4 seria tão interessante. Desde que me afastei da …</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>As redes sociais venceram, ou quase</title>
       <link>https://oieuoshi.vercel.app/blog/misc/as-redes-sociais-venceram-ou-quase</link>
       <guid>https://oieuoshi.vercel.app/blog/misc/as-redes-sociais-venceram-ou-quase</guid>
@@ -103,20 +124,6 @@
       <link>https://oieuoshi.vercel.app/blog/misc/pare-de-fazer</link>
       <guid>https://oieuoshi.vercel.app/blog/misc/pare-de-fazer</guid>
       <description>Rotina em curto - Misc - Uoshi ← blog Já é Setembro misc 🗂️ ♡ … tem algo a dizer? escreve pra mim ↗…</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Como criei um campo de comentários para meu Blog</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/campo-comentarios-blog</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/campo-comentarios-blog</guid>
-      <description>Como criei um campo de comentários para meu Blog - Misc - Uoshi ← blog Como criei um campo de comentários para meu Blog misc 🗂️ Há bastante tempo venho tentando criar uma “simples” caixa de comentários para os posts do blog. O que parecia ser uma tarefa fácil acabou se tornando uma das maiores desve…</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Porque eu fiz uma extensão pra salvar textos destacados</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/porque-eu-fiz-uma-extensao-pra-salvar-textos-destacados</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/porque-eu-fiz-uma-extensao-pra-salvar-textos-destacados</guid>
-      <description>Porque eu fiz uma extensão pra salvar textos destacados - Misc - Uoshi ← blog Porque eu fiz uma extensão pra salvar textos destacados misc 🗂️ Antes de mais nada, esse post, sem querer, virou quase um estudo de caso :D então separei em alguns tópicos pra ficar mais fluído, mas prometo que é rápido, f…</description>
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -141,31 +148,10 @@
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Como conectar um Kinect XBOX usando USB</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/como-conectar-um-kinect-xbox-usando-usb</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/como-conectar-um-kinect-xbox-usando-usb</guid>
-      <description>Como conectar um Kinect XBOX usando USB - Misc - Uoshi ← blog Como conectar um Kinect XBOX usando USB misc 🗂️ Há algumas semanas venho me coçando pra descolar um Kinect de XBOX . Ou melhor, faz algumas semanas que eu estou nessa espécie de hiperfoco com arte digital interativa e consumindo horrores …</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Então ela virou uma cadela</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/entao-ela-virou-uma-cadela</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/entao-ela-virou-uma-cadela</guid>
-      <description>Então ela virou uma cadela - Misc - Uoshi ← blog Então ela virou uma cadela misc 🗂️ O cavaleiro parte em uma aventura enquanto a sua "amada" espera fiel ao seu retorno. Você conhece essa premissa de merda, narrativas que romantizam a espera feminina e normalizam relações abusivas. Gwain's Girlfriend…</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Somos artistas de merda</title>
       <link>https://oieuoshi.vercel.app/blog/misc/somos-artistas-de-merda</link>
       <guid>https://oieuoshi.vercel.app/blog/misc/somos-artistas-de-merda</guid>
       <description>Somos artistas de merda - Misc - Uoshi ← blog Somos artistas de merda misc 🗂️ Me perdi olhando pela janela do 13º andar hoje. Choveu no Centro da cidade, meus pés molharam, mas tudo bem. Lembrei de algo precioso, que talvez tenha ficado no passado e senti aquela ansiedade pois não fiz o suficiente p…</description>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Por que eu codo as coisas?</title>
-      <link>https://oieuoshi.vercel.app/blog/misc/por-que-eu-codo-as-coisas</link>
-      <guid>https://oieuoshi.vercel.app/blog/misc/por-que-eu-codo-as-coisas</guid>
-      <description>Por que eu codo as coisas? - Misc - Uoshi ← blog Por que eu codo as coisas? misc 🗂️ Originalmente publicado no Substack em Julho de 2025. I. Você já se pegou pensando no motivo de fazer isso ou aquilo ... alguma coisa que você faz sem pensar no motivo enquanto faz ? Eu nunca estudei programação, mas…</description>
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -355,6 +341,20 @@
       <link>https://oieuoshi.vercel.app/blog/traducoes/matrix-uma-vida-menos-vazia</link>
       <guid>https://oieuoshi.vercel.app/blog/traducoes/matrix-uma-vida-menos-vazia</guid>
       <description>Matrix - Uma Vida Menos Vazia - Traduções - Uoshi ← blog Matrix - Uma Vida Menos Vazia por Ted McKeever traduções 🤓 A difícil decisão entre o conhecimento e a ignorância através da arte de Ted McKeever no universo de The Matrix das irmãs Wachowski. Recentemente publiquei um reels sobre o por que esc…</description>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Breve história e filosofia do Jardim Digital por Maggie Appleton (2021?)</title>
+      <link>https://oieuoshi.vercel.app/blog/traducoes/breve-historia-filosofia-jardim-digital</link>
+      <guid>https://oieuoshi.vercel.app/blog/traducoes/breve-historia-filosofia-jardim-digital</guid>
+      <description>Breve história e filosofia do Jardim Digital, por Maggie Appleton (2021?) - Traduções - Uoshi ← blog Breve história e filosofia do Jardim Digital por Maggie Appleton (2021?) traduções 🤓 Captura de tela do topo da página da postagem original. Texto original— A Brief History &amp; Ethos of the Digital Gar…</description>
+      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Velhas terras oníricas — O ciclo de vida da criatividade</title>
+      <link>https://oieuoshi.vercel.app/blog/nao-durmo/velhas-terras-oniricas</link>
+      <guid>https://oieuoshi.vercel.app/blog/nao-durmo/velhas-terras-oniricas</guid>
+      <description>Velhas terras oníricas — O ciclo de vida da criatividade - Não Durmo - Uoshi ← blog Velhas terras oníricas — O ciclo de vida da criatividade não durmo 🧠 Você pode assistir este conteúdo no YouTube ou ouvir no Spotify . As crianças parecem ter um potencial infinito quando se trata de criatividade. Nã…</description>
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
