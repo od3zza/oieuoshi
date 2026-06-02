@@ -1368,8 +1368,11 @@ img {
 .sem-estilo * {
   all: unset;
 }
+.sem-estilo hw-search {
+  margin-bottom: 10px;
+}
 
-.sem-estilo hw-search, hw-card {
+.sem-estilo  hw-card {
   border: none;
 }
 
