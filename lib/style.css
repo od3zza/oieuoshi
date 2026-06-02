@@ -1363,9 +1363,14 @@ img {
   line-height: 1;
 }
 
+/* Isolando estilo de Notas script */
 .sem-estilo,
 .sem-estilo * {
   all: unset;
+}
+
+.sem-estilo hw-search, hw-card {
+  border: none;
 }
 
 /* Mobile — jardim e footer */
