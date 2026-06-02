@@ -1363,6 +1363,11 @@ img {
   line-height: 1;
 }
 
+.sem-estilo,
+.sem-estilo * {
+  all: unset;
+}
+
 /* Mobile — jardim e footer */
 @media (max-width: 600px) {
   .post-footer {
