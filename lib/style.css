@@ -1368,11 +1368,12 @@ img {
 .sem-estilo * {
   all: unset;
 }
-.sem-estilo hw-search {
-  margin-bottom: 10px;
+.sem-estilo hw-card {
+  border: none !important;
+  box-shadow: none !important;
 }
-.sem-estilo  hw-card {
-  border: none;
+.sem-estilo hw-search {
+  margin-bottom: 10px !important;
 }
 
 /* Mobile — jardim e footer */
