@@ -312,7 +312,7 @@ button {
   position: relative;
 }
 
-.menu-button {
+nav button {
   padding: 0.6em 2em;
   width: 60%;
   border: 3px solid var(--foreground);
