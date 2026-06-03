@@ -585,6 +585,7 @@ img {
 .gallery img {
   width: 100%;
   height: auto;
+  margin: 0 0 0 0;
   display: block;
 }
 
