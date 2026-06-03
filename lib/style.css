@@ -1,9 +1,5 @@
 /* ============================================================
-   style.css — Uoshi
-   Atualizado com:
-   - Ajustes de leitura (line-height, content-width, espaçamentos)
-   - Estilos do jardim digital (garden.css integrado)
-   - Like button, status badge, footer de post
+   Tentando organizar isso aqui... tá difícil.
    ============================================================ */
 
 /* Fonts */
@@ -583,7 +579,7 @@ img {
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
+  gap: 10px;
 }
 
 .gallery img {
