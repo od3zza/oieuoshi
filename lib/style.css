@@ -304,6 +304,16 @@ a:hover {
 
 button {
   padding: 0.6em 2em;
+  width: auto;
+  border: 3px solid var(--foreground);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.menu-button {
+  padding: 0.6em 2em;
   width: 60%;
   border: 3px solid var(--foreground);
   border-radius: 6px;
