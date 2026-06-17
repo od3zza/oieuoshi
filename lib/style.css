@@ -37,8 +37,8 @@
   --blue: #82a9f5;
   --green: #5CE65C;
 
-  /* 800px — ~65–70 chars/linha, faixa ideal de leitura */
-  --content-width: 800px;
+  /* 1200px — ~65–70 chars/linha, faixa ideal de leitura */
+  --content-width: 1200px;
 
   /* Variáveis de leitura */
   --reading-lh: 1.65;
@@ -576,69 +576,23 @@ img {
   border-radius: 2px;
 }
 
+/* Container da galeria */
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
+  column-width: 280px;
+  column-gap: 16px;
+}
+
+.gallery figure {
+  /* Legenda */
+  margin: 0 0 24px;
+  break-inside: avoid;
 }
 
 .gallery img {
+  display: block;
   width: 100%;
   height: auto;
-  margin: 0 0 0 0;
-  display: block;
-}
-
-/* Carrossel */
-.carousel {
-  display: flex;
-  gap: 12px;
-  overflow-x: auto;
-  padding: 0 40px 10px 0; /* espaço só na direita */
-  scroll-snap-type: x proximity;
-  scroll-behavior: smooth;
-  cursor: grab;
-  user-select: none;
-  -webkit-overflow-scrolling: touch;
-
-  /* fade apenas na direita */
-  -webkit-mask-image: linear-gradient(to right,
-    black 0%,
-    black calc(100% - 40px),
-    transparent 100%
-  );
-  mask-image: linear-gradient(to right,
-    black 0%,
-    black calc(100% - 40px),
-    transparent 100%
-  );
-}
-
-.carousel:active {
-  cursor: grabbing;
-}
-
-/* Esconde scrollbar */
-.carousel::-webkit-scrollbar {
-  display: none;
-}
-
-/* Imagens */
-.carousel img {
-  flex: 0 0 auto;
-  height: 420px;
-  width: auto;
-  max-width: 85vw;
-  border-radius: 8px;
-  scroll-snap-align: start;
-  pointer-events: none;
-  user-select: none;
-  object-fit: contain;
-  transition: transform 0.2s ease;
-}
-
-.carousel img:hover {
-  transform: scale(1.02);
+  margin: 0 0 8px;
 }
 
 /**********************
@@ -1219,10 +1173,12 @@ img {
 .sem-estilo * {
   all: unset;
 }
+
 .sem-estilo hw-card {
   border: none !important;
   box-shadow: none !important;
 }
+
 .sem-estilo hw-search {
   margin-bottom: 10px !important;
 }
