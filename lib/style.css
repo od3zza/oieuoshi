@@ -595,6 +595,69 @@ img {
   margin: 0 0 8px;
 }
 
+/* ============================================================
+   Lightbox 
+   ============================================================ */
+
+/* Altera o cursor apenas nas imagens de conteúdo para não afetar ícones */
+.main img, .content img, .gallery img {
+  cursor: zoom-in;
+  transition: opacity 0.2s ease;
+}
+
+.main img:hover, .content img:hover, .gallery img:hover {
+  opacity: 0.9; /* Dá um leve feedback visual ao passar o mouse */
+}
+
+/* Fundo fosco e escuro que cobre a tela toda */
+.lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85); /* Fundo escuro semi-transparente */
+  backdrop-filter: blur(5px); /* Cria o efeito "fosco" no fundo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Garante que fique por cima da sua sidebar (z-index: 100) */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  cursor: zoom-out; /* Cursor de lupa com "-" para fechar */
+}
+
+/* Classe ativada pelo JavaScript para mostrar o fundo */
+.lightbox-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Imagem ampliada no centro da tela */
+.lightbox-image {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+  /* A própria imagem também tem o cursor de diminuir, já que clicar nela também fechará */
+  cursor: zoom-out; 
+}
+
+/* Se a imagem estiver dentro de uma tag <a>, volta ao comportamento padrão */
+.main a img, 
+.content a img, 
+.gallery a img {
+  cursor: pointer; /* Cursor de mãozinha de link, não a lupa */
+}
+
+.main a img:hover, 
+.content a img:hover, 
+.gallery a img:hover {
+  opacity: 1; /* Remove aquele feedback de opacidade do lightbox */
+}
+
 /**********************
  * Footer
  *********************/
