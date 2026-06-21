@@ -42,9 +42,7 @@
 
   /* Variáveis de leitura */
   --reading-lh: 1.65;
-  /* era 1.5 — mais respiro entre linhas */
   --para-gap: 1.4em;
-  /* era 1em — ritmo vertical mais claro */
 
   /* Dark Mode */
   --dark-bg: #191919;
@@ -265,7 +263,7 @@ body.dark-mode .gd-tag:hover {
 }
 
 /**********************
- * Estilos gerais
+ * Estilos gerais (Restaurado para as outras páginas)
  *********************/
 html {
   scroll-behavior: smooth;
@@ -274,11 +272,11 @@ html {
 body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  background: var(--background);
+  background: var(--background); /* Mantém o fundo branco nas outras páginas */
   color: var(--foreground);
   font-family: "Rubik", sans-serif;
   margin: auto;
-  padding: var(--spacing);
+  padding: var(--spacing); /* Mantém o espaçamento nas outras páginas */
 }
 
 /**********************
@@ -324,9 +322,7 @@ nav button {
 p {
   font-size: var(--font-size);
   margin: 0 0 var(--para-gap) 0;
-  /* era 1em — mais espaço entre parágrafos */
   line-height: var(--reading-lh);
-  /* era 1.5 — mais respiro */
   text-align: justify;
   hyphens: auto;
   -webkit-hyphens: auto;
@@ -356,7 +352,6 @@ h2 {
   font-size: var(--font-size-xl);
   font-weight: 700;
   margin: 2.8rem 0 0.6rem 0;
-  /* era ~1.5rem — cria quebra visual clara */
 }
 
 h3 {
@@ -364,7 +359,6 @@ h3 {
   font-size: var(--font-size-l);
   font-weight: 600;
   margin: 2.2rem 0 0.5rem 0;
-  /* era ~1.2rem */
 }
 
 sub {
@@ -473,7 +467,6 @@ blockquote {
   text-justify: inter-word;
   margin: 1.8rem 0;
   padding: 0.2rem 0 0.2rem 2rem;
-  /* era padding-left: 12% — excessivo */
   border-left: 3px solid var(--border);
   color: var(--foreground);
 }
@@ -513,7 +506,6 @@ nav p {
 hr {
   background-color: var(--foreground);
   margin: 2.5rem auto;
-  /* era 15px — hr precisa respirar dos dois lados */
   width: 50%;
   height: 3px;
   max-width: 430px;
@@ -541,7 +533,6 @@ hr {
   z-index: 100;
   top: 10px;
   right: 10px;
-  /* Alterado de 'left: 0;' para 'right: 0;' */
   width: 150px;
   text-align: center;
   margin-bottom: var(--spacing-s);
@@ -552,7 +543,6 @@ hr {
     width: 150px;
     position: fixed;
     right: 10px;
-    /* Alterado de 'left: 0;' para 'right: 0;' aqui também */
     top: 10px;
     text-align: left;
     hyphens: none;
@@ -563,7 +553,6 @@ hr {
     top: 10px;
   }
 }
-
 
 /**********************
  * Imagens
@@ -583,7 +572,6 @@ img {
 }
 
 .gallery figure {
-  /* Legenda */
   margin: 0 0 24px;
   break-inside: avoid;
 }
@@ -598,64 +586,57 @@ img {
 /* ============================================================
    Lightbox 
    ============================================================ */
-
-/* Altera o cursor apenas nas imagens de conteúdo para não afetar ícones */
 .main img, .content img, .gallery img {
   cursor: zoom-in;
   transition: opacity 0.2s ease;
 }
 
 .main img:hover, .content img:hover, .gallery img:hover {
-  opacity: 0.9; /* Dá um leve feedback visual ao passar o mouse */
+  opacity: 0.9; 
 }
 
-/* Fundo fosco e escuro que cobre a tela toda */
 .lightbox-overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(0, 0, 0, 0.85); /* Fundo escuro semi-transparente */
-  backdrop-filter: blur(5px); /* Cria o efeito "fosco" no fundo */
+  background-color: rgba(0, 0, 0, 0.85); 
+  backdrop-filter: blur(5px); 
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 9999; /* Garante que fique por cima da sua sidebar (z-index: 100) */
+  z-index: 9999; 
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.3s ease, visibility 0.3s ease;
-  cursor: zoom-out; /* Cursor de lupa com "-" para fechar */
+  cursor: zoom-out; 
 }
 
-/* Classe ativada pelo JavaScript para mostrar o fundo */
 .lightbox-overlay.active {
   opacity: 1;
   visibility: visible;
 }
 
-/* Imagem ampliada no centro da tela */
 .lightbox-image {
   max-width: 90vw;
   max-height: 90vh;
   object-fit: contain;
   border-radius: 4px;
   box-shadow: 0 5px 25px rgba(0,0,0,0.5);
-  /* A própria imagem também tem o cursor de diminuir, já que clicar nela também fechará */
   cursor: zoom-out; 
 }
 
-/* Se a imagem estiver dentro de uma tag <a>, volta ao comportamento padrão */
 .main a img, 
 .content a img, 
 .gallery a img {
-  cursor: pointer; /* Cursor de mãozinha de link, não a lupa */
+  cursor: pointer; 
 }
 
 .main a img:hover, 
 .content a img:hover, 
 .gallery a img:hover {
-  opacity: 1; /* Remove aquele feedback de opacidade do lightbox */
+  opacity: 1; 
 }
 
 /**********************
@@ -708,11 +689,9 @@ img {
   0% {
     opacity: 0.5;
   }
-
   50% {
     opacity: 1;
   }
-
   100% {
     opacity: 0.5;
   }
@@ -859,7 +838,6 @@ img {
   grid-column: 1 / -1;
 }
 
-/* Scrollbar */
 .highlights-container::-webkit-scrollbar {
   width: 8px;
 }
@@ -883,12 +861,10 @@ img {
   body {
     padding: 1rem;
   }
-
   .controls {
     flex-direction: column;
     gap: 0.75rem;
   }
-
   .search-container {
     min-width: 100%;
   }
@@ -946,12 +922,9 @@ img {
   opacity: 0.8;
 }
 
-
 /**********************
  * Jardim Digital
  *********************/
-
-/* Datas do post */
 .post-date {
   font-family: "Merriweather", serif;
   font-size: var(--font-size-s);
@@ -971,7 +944,6 @@ img {
   font-style: italic;
 }
 
-/* Status badge (inline no h1) */
 .post-status {
   display: inline-flex;
   align-items: center;
@@ -1001,7 +973,6 @@ img {
   background: #f4fbf0;
 }
 
-/* Footer do post: like + email */
 .post-footer {
   max-width: var(--content-width);
   margin: 2.5rem auto 0;
@@ -1014,7 +985,6 @@ img {
   flex-wrap: wrap;
 }
 
-/* Like: só ícone + número, sem caixa */
 .like-btn {
   display: inline-flex;
   align-items: center;
@@ -1054,7 +1024,6 @@ img {
   line-height: 1;
 }
 
-/* Convite por email */
 .post-email {
   font-family: "Merriweather", serif;
   font-size: var(--font-size-s);
@@ -1081,7 +1050,6 @@ img {
   color: var(--accent);
 }
 
-/* Seções do jardim */
 .gd-footer {
   max-width: var(--content-width);
   margin: 2.5rem auto 0;
@@ -1108,7 +1076,6 @@ img {
   margin-bottom: 0.2rem;
 }
 
-/* Nós: links simples */
 .gd-nodes {
   display: flex;
   flex-direction: column;
@@ -1141,7 +1108,6 @@ img {
   flex-shrink: 0;
 }
 
-/* Backlinks */
 .gd-backlinks {
   display: flex;
   flex-direction: column;
@@ -1170,7 +1136,6 @@ img {
   flex-shrink: 0;
 }
 
-/* Relacionados por tag */
 .gd-related {
   display: flex;
   flex-direction: column;
@@ -1204,7 +1169,6 @@ img {
   flex-wrap: wrap;
 }
 
-/* Tags */
 .gd-tag {
   font-family: "Merriweather", serif;
   font-size: var(--font-size-s);
@@ -1231,7 +1195,6 @@ img {
   line-height: 1;
 }
 
-/* Isolando estilo de Notas script */
 .sem-estilo,
 .sem-estilo * {
   all: unset;
@@ -1246,19 +1209,151 @@ img {
   margin-bottom: 10px !important;
 }
 
-/* Mobile — jardim e footer */
 @media (max-width: 600px) {
   .post-footer {
     flex-direction: column;
     align-items: flex-start;
   }
-
   .post-email {
     text-align: left;
   }
-
   .gd-node,
   .gd-related-post {
     flex-wrap: wrap;
+  }
+}
+
+
+/* ============================================================
+   Ajustes EXCLUSIVOS da Home (Fundo com GIF)
+   ============================================================ */
+
+/* Quando a página for a home, removemos os respiros e colocamos o fundo transparente para o GIF */
+body.home-page {
+  background-color: transparent !important; 
+  margin: 0;
+  padding: 0;
+}
+
+/* Posicionamento do GIF de fundo na Home */
+#bg-gif {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; /* Garante que preencha toda a tela sem deixar bordas */
+  z-index: -100;
+  pointer-events: none;
+  opacity: 1; 
+  margin: 0 !important; /* <--- ESSA É A MÁGICA QUE REMOVE A FAIXA BRANCA! */
+  padding: 0 !important; /* Por precaução, também zeramos o padding */
+}
+
+/* Garante que os textos e o conteúdo da home fiquem acima do GIF */
+body.home-page .main,
+body.home-page .footer {
+  position: relative; 
+  z-index: 10;
+}
+ 
+
+
+/* ============================================================
+   Logo e Navegação (Valem para TODAS as páginas)
+   ============================================================ */
+
+/* Logo fixado no Canto Superior Esquerdo */
+/* Logo em texto (estilo igual ao Menu) fixado no Canto Superior Esquerdo */
+#logo {
+  all: unset; /* Limpa qualquer estilo padrão de link */
+  position: fixed; /* Traz a posição fixa de volta (o unset apaga ela) */
+  top: 20px;
+  left: 20px;
+  z-index: 105;
+  background-color: black;
+  color: white;
+  padding: 2px;
+  font-family: "Rubik", sans-serif;
+  font-size: var(--font-size-m);
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.2s ease;
+}
+
+/* Efeito Hover do logo */
+#logo:hover {
+  background-color: white;
+  color: black;
+}
+
+/* Navegação Fixa - Canto Superior Direito */
+.top-nav {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; 
+  justify-content: flex-end;
+  gap: 8px;
+  z-index: 105;
+}
+
+/* Estilo minimalista dos botões do topo */
+.top-nav button {
+  all: unset;
+  background-color: black;
+  color: white;
+  padding: 2px;
+  font-family: "Rubik", sans-serif;
+  font-size: var(--font-size-m);
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+  border-radius: 0;
+  transition: all 0.2s ease;
+}
+
+/* Efeito Hover dos botões minimalistas */
+.top-nav button:hover {
+  background-color: white;
+  color: black;
+}
+
+
+/* ============================================================
+   Ajustes Responsivos para o Logo e o Menu (Mobile)
+   ============================================================ */
+@media (max-width: 768px) {
+  /* Volta o logo para o centro e permite que ele role com a página */
+  #logo {
+    position: relative;
+    top: 0;
+    left: 0;
+    margin: 10px auto 20px auto !important; /* Centraliza na tela */
+    display: table; /* Mantém o fundo preto grudadinho na palavra */
+  }
+
+  /* Centraliza a navegação abaixo do logo */
+  .top-nav {
+    position: relative;
+    top: 0;
+    right: 0;
+    justify-content: center; /* Centraliza os botões */
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  /* Diminui levemente a fonte dos botões para encaixar melhor no celular */
+  .top-nav button {
+    font-size: 14px;
+    padding: 4px; /* Aumentamos 2px para o toque do dedo ser mais fácil */
+  }
+
+  /* Compensa o espaço da apresentação central para não colar no menu */
+  .main {
+    padding-top: 10px;
   }
 }
