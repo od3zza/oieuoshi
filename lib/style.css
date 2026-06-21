@@ -1225,7 +1225,7 @@ img {
 
 
 /* ============================================================
-   Ajustes EXCLUSIVOS da Home (Fundo com GIF)
+   Ajustes da Home  
    ============================================================ */
 
 /* Quando a página for a home, removemos os respiros e colocamos o fundo transparente para o GIF */
@@ -1235,8 +1235,8 @@ body.home-page {
   padding: 0;
 }
 
-/* Posicionamento do GIF de fundo na Home */
-#bg-gif {
+/* Posicionamento do Vídeo de fundo na Home */
+#bg-video {
   position: fixed;
   top: 0;
   left: 0;
@@ -1246,8 +1246,8 @@ body.home-page {
   z-index: -100;
   pointer-events: none;
   opacity: 1; 
-  margin: 0 !important; /* <--- ESSA É A MÁGICA QUE REMOVE A FAIXA BRANCA! */
-  padding: 0 !important; /* Por precaução, também zeramos o padding */
+  margin: 0 !important; 
+  padding: 0 !important; 
 }
 
 /* Garante que os textos e o conteúdo da home fiquem acima do GIF */
