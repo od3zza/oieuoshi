@@ -23,12 +23,12 @@
   --highlight: rgba(254, 203, 202, 0.5);
   --border: #ddd;
 
-  --font-size-s: 12px;
-  --font-size-m: 16px;
-  --font-size: 20px;
-  --font-size-l: 22px;
-  --font-size-xl: 30px;
-  --font-size-xxl: 36px;
+  --font-size-s: 10px;
+  --font-size-m: 14px;
+  --font-size: 18px;
+  --font-size-l: 20px;
+  --font-size-xl: 28px;
+  --font-size-xxl: 34px;
 
   --red-light: #fecbca;
   --red: #f83735;
@@ -561,26 +561,29 @@ img {
   padding: 0px;
   max-width: 100%;
   display: block;
-  margin: 1em auto 2em auto;
+  margin: 1em auto 0em auto;
   border-radius: 2px;
 }
 
-/* Container da galeria */
+/* Container da galeria usando CSS Grid */
 .gallery {
-  column-width: 280px;
-  column-gap: 16px;
+  display: grid;
+  /* Cria colunas de no mínimo 280px e preenche o espaço automaticamente */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px; 
 }
 
+/* O resto continua muito parecido, só não precisamos mais do break-inside */
 .gallery figure {
-  margin: 0 0 24px;
-  break-inside: avoid;
+  margin: 0;
 }
 
 .gallery img {
   display: block;
   width: 100%;
   height: auto;
-  margin: 0 0 8px;
+  border-radius: 2px;
+  margin: 0em auto 0em auto;
 }
 
 /* ============================================================
