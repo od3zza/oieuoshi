@@ -1274,8 +1274,8 @@ body.home-page .footer {
   top: 20px;
   left: 20px;
   z-index: 105;
-  background-color: black;
-  color: white;
+  background-color: var(--background);
+  color: var(--foreground);
   padding: 2px;
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-m);
@@ -1287,8 +1287,8 @@ body.home-page .footer {
 
 /* Efeito Hover do logo */
 #logo:hover {
-  background-color: white;
-  color: black;
+  background-color: var(--foreground);
+  color: var(--background);
 }
 
 /* Navegação Fixa - Canto Superior Direito */
@@ -1307,8 +1307,8 @@ body.home-page .footer {
 /* Estilo minimalista dos botões do topo */
 .top-nav button {
   all: unset;
-  background-color: black;
-  color: white;
+  background-color: var(--background);
+  color: var(--foreground);
   padding: 2px;
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-m);
@@ -1321,8 +1321,8 @@ body.home-page .footer {
 
 /* Efeito Hover dos botões minimalistas */
 .top-nav button:hover {
-  background-color: white;
-  color: black;
+  background-color: var(--foreground);
+  color: var(--background);
 }
 
 
