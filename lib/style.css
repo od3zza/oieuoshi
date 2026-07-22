@@ -430,6 +430,7 @@ code {
   padding: 2px 4px;
   border-radius: 3px;
   font-family: 'Courier New', monospace;
+  font-size: var(--font-size-m);
 }
 
 ul,
