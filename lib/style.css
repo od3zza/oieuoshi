@@ -38,7 +38,7 @@
   --green: #5CE65C;
 
   /* 1200px — ~65–70 chars/linha, faixa ideal de leitura */
-  --content-width: 1200px;
+  --content-width: 1000px;
 
   /* Variáveis de leitura */
   --reading-lh: 1.65;
@@ -534,7 +534,7 @@ hr {
   z-index: 100;
   top: 10px;
   right: 10px;
-  width: 150px;
+  width: 250px;
   text-align: center;
   margin-bottom: var(--spacing-s);
 }
