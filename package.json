@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "turndown": "^7.2.4"
+  },
+  "type": "module",
+  "name": "oieuoshi",
+  "version": "1.0.0",
+  "description": "Este é um espaço online onde minhas ideias, notas, arte e criações são armazenadas e compartilhadas.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/od3zza/oieuoshi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/od3zza/oieuoshi/issues"
+  },
+  "homepage": "https://github.com/od3zza/oieuoshi#readme"
+}
