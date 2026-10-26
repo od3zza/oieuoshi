@@ -2,7 +2,6 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as cheerio from "cheerio";
-import TurndownService from "turndown";
 
 // ---------- Configuração ----------
 const BLOG = "https://oieuoshi.blogspot.com";
@@ -12,8 +11,13 @@ const ASSETS_DISK = path.join(ROOT, "assets", "blog"); // onde salva no disco
 const ASSETS_URL = "/assets/blog";                      // como aparece no post
 const MAP_FILE = path.join(ROOT, "blog", "scripts", "blogger-map.json");
 
+// Coloque aqui o que vai no <head> de cada post, por exemplo o CSS do seu site:
+// const HEAD_EXTRA = `<link rel="stylesheet" href="/style.css">`;
+const HEAD_EXTRA = "";
+
 const BLOGGER_IMG = /googleusercontent\.com|bp\.blogspot\.com|ggpht\.com/;
 const PARA = "§§P§§";
+const BLOCK_START = /^<(p|ul|ol|h[1-6]|blockquote|pre|table|figure|iframe|hr)[\s>/]/i;
 
 // ---------- Mapa de posts já importados (ID do Blogger -> slug) ----------
 const map = await fs.readFile(MAP_FILE, "utf8").then(JSON.parse).catch(() => ({}));
@@ -49,7 +53,7 @@ async function downloadImage(url, slug, n) {
   return `${ASSETS_URL}/${slug}/${n}.${ext}`;
 }
 
-// ---------- Limpeza do HTML do Blogger -> Markdown ----------
+// ---------- Limpeza do HTML do Blogger ----------
 async function cleanContent(html, slug) {
   // <br><br> vira separador de parágrafo
   html = html.replace(/(<br\s*\/?>\s*){2,}/gi, PARA);
@@ -90,32 +94,58 @@ async function cleanContent(html, slug) {
 
   $("a[name]").remove();
   $("span, font").each((_, el) => $(el).replaceWith($(el).contents()));
-  $($("div").get().reverse()).each((_, el) => $(el).replaceWith(`<p>${$(el).html()}</p>`));
+  // div vira só uma quebra de parágrafo (evita <p> dentro de <p>)
+  $($("div").get().reverse()).each((_, el) => $(el).replaceWith(`${PARA}${$(el).html()}${PARA}`));
 
-  const td = new TurndownService({
-    headingStyle: "atx",
-    bulletListMarker: "-",
-    emDelimiter: "*",
-    codeBlockStyle: "fenced",
+  // monta os parágrafos
+  const paragraphs = $.html()
+    .replace(/(§§P§§\s*){2,}/g, PARA)
+    .replace(/&nbsp;|\u00a0/g, " ")
+    .split(PARA)
+    .map((chunk) => chunk.trim())
+    .filter((chunk) => chunk && chunk !== "<br>" && chunk !== "<br/>")
+    .map((chunk) => (BLOCK_START.test(chunk) ? chunk : `<p>${chunk}</p>`));
+
+  return paragraphs.join("\n\n");
+}
+
+// ---------- Página HTML ----------
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+function buildPage(title, date, body) {
+  const pretty = new Date(`${date}T12:00:00Z`).toLocaleDateString("pt-BR", {
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
   });
-  td.keep(["iframe"]);
+  return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)} - Uoshi</title>
+${HEAD_EXTRA}
+</head>
+<body>
+<article>
+<h1>${esc(title)}</h1>
+<time datetime="${date}">${pretty}</time>
 
-  return td
-    .turndown($.html())
-    .replaceAll(PARA, "\n\n")
-    .replace(/\u00a0/g, " ")
-    .replace(/[ \t]+\n/g, "\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim();
+${body}
+</article>
+</body>
+</html>
+`;
 }
 
 // ---------- Slug sem colisão ----------
-const fileExists = (p) => fs.access(p).then(() => true, () => false);
+const exists = (p) => fs.access(p).then(() => true, () => false);
 
 async function uniqueSlug(base) {
   const taken = new Set(Object.values(map));
   let slug = base;
-  for (let i = 2; taken.has(slug) || (await fileExists(path.join(POSTS_DIR, `${slug}.md`))); i++) {
+  for (let i = 2; taken.has(slug) || slug === "scripts" || (await exists(path.join(POSTS_DIR, slug))); i++) {
     slug = `${base}-${i}`;
   }
   return slug;
@@ -138,11 +168,9 @@ for (const entry of await fetchAllEntries()) {
   const date = entry.published.$t.slice(0, 10); // AAAA-MM-DD
   const body = await cleanContent(entry.content?.$t ?? "", slug);
 
-  await fs.mkdir(POSTS_DIR, { recursive: true });
-  await fs.writeFile(
-    path.join(POSTS_DIR, `${slug}.md`),
-    `---\ntitle: ${JSON.stringify(title)}\ndate: ${date}\n---\n\n${body}\n`
-  );
+  const dir = path.join(POSTS_DIR, slug);
+  await fs.mkdir(dir, { recursive: true });
+  await fs.writeFile(path.join(dir, "index.html"), buildPage(title, date, body));
 
   map[id] = slug;
   created++;
