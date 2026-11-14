@@ -5,6 +5,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
 /**********************
  * Variáveis globais
  *********************/
@@ -19,7 +20,7 @@
   --accent: #f83735;
   --highlight: rgba(254, 203, 202, 0.5);
   --border: #ddd;
-  --font-size-s: 10px;
+  --font-size-s: 12px;
   --font-size-m: 14px;
   --font-size: 18px;
   --font-size-l: 20px;
@@ -45,6 +46,7 @@
   --dark-close-btn: #ff6666;
   --dark-hr: #eeeeee;
 }
+
 /**********************
  * Dark Mode
  *********************/
@@ -52,179 +54,226 @@ body.dark-mode {
   background: var(--dark-bg);
   color: var(--dark-text);
 }
+
 body.dark-mode a,
 body.dark-mode button {
   color: var(--dark-text);
 }
+
 body.dark-mode .menu span {
   color: var(--dark-text);
 }
+
 body.dark-mode hr {
   background-color: var(--dark-hr);
 }
+
 body.dark-mode .comments-form {
   background: var(--dark-popup-bg);
   border-color: var(--dark-border);
 }
+
 body.dark-mode .comments-form h3,
 body.dark-mode .comments-list h3 {
   color: var(--dark-text);
 }
+
 body.dark-mode .form-group label {
   color: var(--dark-text);
 }
+
 body.dark-mode .form-group input,
 body.dark-mode .form-group textarea {
   background: var(--dark-bg);
   border-color: var(--dark-border);
   color: var(--dark-text);
 }
+
 body.dark-mode .form-group input:focus,
 body.dark-mode .form-group textarea:focus {
   border-color: var(--dark-link);
 }
+
 body.dark-mode .comment-author {
   color: var(--dark-text);
 }
+
 body.dark-mode .comment-date {
   color: var(--dark-border);
 }
+
 body.dark-mode .comment-text {
   color: var(--dark-text);
 }
+
 body.dark-mode .loading,
 body.dark-mode .no-comments {
   color: var(--dark-border);
 }
+
 body.dark-mode .error {
   background: #4a1919;
   color: #ffcccc;
 }
+
 body.dark-mode .success {
   background: #1e3a24;
   color: #ccffcc;
 }
+
 body.dark-mode .tag {
   border-color: var(--dark-border);
   color: var(--dark-text);
 }
+
 body.dark-mode .tag:hover,
 body.dark-mode .tag.active {
   background-color: var(--dark-link);
   color: var(--dark-bg);
   border-color: var(--dark-link);
 }
+
 body.dark-mode .article-card {
   border-color: var(--dark-border);
   background-color: var(--dark-bg);
 }
+
 body.dark-mode .article-title {
   color: var(--dark-text);
 }
+
 body.dark-mode .article-tags {
   color: var(--dark-border);
 }
+
 body.dark-mode .article-card.highlighted {
   border-left-color: var(--dark-link);
   background-color: var(--dark-popup-bg);
 }
+
 body.dark-mode .article-link {
   color: var(--dark-link);
 }
+
 body.dark-mode .description {
   color: var(--dark-text);
 }
+
 body.dark-mode .empty-state {
   color: var(--dark-border);
 }
+
 body.dark-mode .highlights-container::-webkit-scrollbar-track {
   background: var(--dark-bg);
 }
+
 body.dark-mode .highlights-container::-webkit-scrollbar-thumb {
   background: var(--dark-border);
   border-color: var(--dark-popup-bg);
 }
+
 body.dark-mode .highlights-container::-webkit-scrollbar-thumb:hover {
   background: var(--dark-link);
   border-color: var(--dark-border);
 }
+
 body.dark-mode .footnote-text {
   background: var(--dark-popup-bg);
   border-left-color: var(--dark-link);
 }
+
 /* Dark mode — jardim e footer do post */
 body.dark-mode .post-date {
   color: var(--dark-border);
 }
+
 body.dark-mode .post-status {
   border-color: var(--dark-border);
   color: var(--dark-border);
   background: transparent;
 }
+
 body.dark-mode .post-status.growing {
   color: var(--dark-link);
   border-color: var(--dark-link);
   background: transparent;
 }
+
 body.dark-mode .post-status.seedling {
   color: #8ac07a;
   border-color: #8ac07a;
   background: transparent;
 }
+
 body.dark-mode .post-footer {
   border-top-color: var(--dark-text);
 }
+
 body.dark-mode .like-btn {
   color: var(--dark-border);
 }
+
 body.dark-mode .like-btn:hover,
 body.dark-mode .like-btn.liked {
   color: var(--accent);
 }
+
 body.dark-mode .post-email {
   color: var(--dark-border);
 }
+
 body.dark-mode .post-email a {
   color: var(--dark-text);
 }
+
 body.dark-mode .gd-footer {
   border-top-color: var(--dark-border);
 }
+
 body.dark-mode .gd-label {
   color: var(--dark-border);
 }
+
 body.dark-mode .gd-node,
 body.dark-mode .gd-backlink,
 body.dark-mode .gd-related-post {
   color: var(--dark-text);
 }
+
 body.dark-mode .gd-backlink-arrow {
   color: var(--dark-border);
 }
+
 body.dark-mode .gd-tag {
   border-color: var(--dark-border);
   color: var(--dark-border);
 }
+
 body.dark-mode .gd-tag:hover {
   background: var(--dark-link);
   border-color: var(--dark-link);
   color: var(--dark-bg);
 }
+
 /**********************
  * Estilos gerais (Restaurado para as outras páginas)
  *********************/
 html {
   scroll-behavior: smooth;
 }
+
 body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  background: var(--background); /* Mantém o fundo branco nas outras páginas */
+  background: var(--background);
+  /* Mantém o fundo branco nas outras páginas */
   color: var(--foreground);
   font-family: "Rubik", sans-serif;
   margin: auto;
-  padding: var(--spacing); /* Mantém o espaçamento nas outras páginas */
+  padding: var(--spacing);
+  /* Mantém o espaçamento nas outras páginas */
 }
+
 /**********************
  * Links e botões
  *********************/
@@ -237,9 +286,11 @@ button {
   line-height: 1.5;
   text-decoration: none;
 }
+
 a:hover {
   text-decoration: underline;
 }
+
 button {
   padding: 0.6em 2em;
   width: auto;
@@ -249,6 +300,7 @@ button {
   cursor: pointer;
   position: relative;
 }
+
 nav button {
   padding: 0.6em 2em;
   width: 60%;
@@ -258,6 +310,7 @@ nav button {
   cursor: pointer;
   position: relative;
 }
+
 /**********************
  * Textos e parágrafos
  *********************/
@@ -265,13 +318,14 @@ p {
   font-size: var(--font-size);
   margin: 0 0 var(--para-gap) 0;
   line-height: var(--reading-lh);
-  text-align: justify;
+  text-align: left;
   hyphens: auto;
   -webkit-hyphens: auto;
   -moz-hyphens: auto;
   word-break: break-word;
-  text-justify: inter-word;
+  /* text-justify: inter-word; */
 }
+
 h1,
 h2,
 h3,
@@ -280,24 +334,28 @@ h5,
 h6 {
   line-height: 1.2;
 }
+
 h1 {
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-xxl);
   font-weight: 900;
   margin: 0 0 10px 0;
 }
+
 h2 {
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-xl);
   font-weight: 700;
   margin: 2.8rem 0 0.6rem 0;
 }
+
 h3 {
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-l);
   font-weight: 600;
   margin: 2.2rem 0 0.5rem 0;
 }
+
 sub {
   font-family: "Merriweather", serif;
   font-weight: normal;
@@ -309,6 +367,7 @@ sub {
   display: inline-block;
   margin-bottom: var(--spacing-s);
 }
+
 sub a {
   text-decoration: underline;
   font-family: inherit;
@@ -320,6 +379,7 @@ sub a {
   margin-bottom: inherit;
   display: inherit;
 }
+
 figcaption {
   font-family: "Merriweather", serif;
   font-weight: normal;
@@ -327,26 +387,30 @@ figcaption {
   color: var(--text-light);
   text-transform: uppercase;
   text-align: center;
-  margin-bottom: 15px;
+  margin-top: 5px;
+  margin-bottom: 18px;
   display: block;
   width: 100%;
 }
+
 figcaption a {
   text-decoration: underline;
-  font-family: inherit;
-  font-weight: inherit;
-  font-size: inherit;
-  color: inherit;
-  text-transform: inherit;
-  vertical-align: inherit;
-  margin-bottom: inherit;
-  display: inline;
-  text-align: inherit;
 }
+
 iframe {
   margin-top: 1em;
   margin-bottom: 2em;
 }
+
+.video-container {
+  /* Centralizar vídeo iframe embedado */
+  display: flex;
+  justify-content: center;
+  /* Centraliza na horizontal */
+  align-items: center;
+  /* Centraliza na vertical (opcional) */
+}
+
 pre {
   background-color: #f4f4f4;
   border: 1px solid #ddd;
@@ -356,6 +420,7 @@ pre {
   font-family: 'Courier New', monospace;
   line-height: 1.4;
 }
+
 code {
   background-color: #f4f4f4;
   padding: 2px 4px;
@@ -363,12 +428,14 @@ code {
   font-family: 'Courier New', monospace;
   font-size: var(--font-size-m);
 }
+
 ul,
 ol {
   margin-block: 1rem;
   margin-inline-start: 1rem;
   padding-inline-start: 1.5rem;
 }
+
 li {
   font-size: var(--font-size);
   line-height: var(--reading-lh);
@@ -380,15 +447,19 @@ li {
   word-break: break-word;
   margin-bottom: 0;
 }
+
 li:last-child {
   margin-bottom: 0;
 }
+
 li::marker {
   opacity: 0.55;
   font-weight: 500;
 }
+
 blockquote {
-  font-size: var(--font-size-m);
+  font-size: var(--font-size);
+  font-style: italic;
   line-height: var(--reading-lh);
   text-align: justify;
   text-justify: inter-word;
@@ -397,12 +468,14 @@ blockquote {
   border-left: 3px solid var(--border);
   color: var(--foreground);
 }
+
 blockquote a {
-  font-size: var(--font-size-m);
+  font-size: var(--font-size);
   color: inherit;
   text-decoration: underline;
   font-weight: bold;
 }
+
 /**********************
  * Menu e navegação
  *********************/
@@ -410,10 +483,12 @@ nav {
   align-items: center;
   text-align: center;
 }
+
 nav p {
   text-align: center;
   width: 100%;
 }
+
 .menu span {
   color: var(--foreground);
   font-family: "Rubik", sans-serif;
@@ -421,9 +496,11 @@ nav p {
   font-size: var(--font-size-m);
   line-height: 1.5;
 }
+
 .menu span:hover {
   text-decoration: underline;
 }
+
 hr {
   background-color: var(--foreground);
   margin: 2.5rem auto;
@@ -432,18 +509,21 @@ hr {
   max-width: 430px;
   border: none;
 }
+
 /**********************
  * Layout e contêineres
  *********************/
 .container {
   padding-top: var(--spacing-l);
 }
+
 .main,
 .content {
   max-width: var(--content-width);
   margin: auto;
   padding: var(--spacing);
 }
+
 /* Sidebar */
 .sidebar {
   font-family: "Rubik", sans-serif;
@@ -455,6 +535,7 @@ hr {
   text-align: right;
   margin-bottom: var(--spacing-s);
 }
+
 /* Navegação da sidebar */
 .sections {
   display: flex;
@@ -462,8 +543,9 @@ hr {
   align-items: flex-end;
   gap: 10px;
 }
+
 /* Etiquetas: início, capítulos e links internos */
-.sections > a,
+.sections>a,
 .sections summary,
 .sections li a {
   display: inline-block;
@@ -476,17 +558,21 @@ hr {
   padding: 2px 6px;
   text-decoration: none;
 }
+
 /* Menu recolhível */
 .sections details {
   cursor: pointer;
 }
+
 .sections summary {
   list-style: none;
   cursor: pointer;
 }
+
 .sections summary::-webkit-details-marker {
   display: none;
 }
+
 /* Lista de capítulos */
 .sections ul {
   display: flex;
@@ -497,24 +583,28 @@ hr {
   padding: 10px 0 0;
   margin: 0;
 }
+
 .sections li {
   margin: 0;
 }
+
 /* Interação */
-.sections > a:hover,
+.sections>a:hover,
 .sections summary:hover,
 .sections li a:hover {
   background: black;
   color: white;
 }
+
 /* Dark mode */
-body.dark-mode .sections > a,
+body.dark-mode .sections>a,
 body.dark-mode .sections summary,
 body.dark-mode .sections li a {
   background: var(--dark-bg);
   color: var(--dark-text);
 }
-body.dark-mode .sections > a:hover,
+
+body.dark-mode .sections>a:hover,
 body.dark-mode .sections summary:hover,
 body.dark-mode .sections li a:hover {
   background: var(--dark-text);
@@ -553,10 +643,12 @@ body.dark-mode .sections li a:hover {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 24px;
 }
+
 /* O resto continua muito parecido, só não precisamos mais do break-inside */
 .text-columns figure {
   margin: 0;
 }
+
 .text-columns img {
   display: block;
   width: 100%;
@@ -564,6 +656,7 @@ body.dark-mode .sections li a:hover {
   border-radius: 2px;
   margin: 0em auto 0em auto;
 }
+
 /**********************
  * Imagens
  *********************/
@@ -574,6 +667,7 @@ img {
   margin: 1em auto 0em auto;
   border-radius: 2px;
 }
+
 /* Container da galeria usando CSS Grid */
 .gallery {
   display: grid;
@@ -581,10 +675,12 @@ img {
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 12px;
 }
+
 /* O resto continua muito parecido, só não precisamos mais do break-inside */
 .gallery figure {
   margin: 0;
 }
+
 .gallery img {
   display: block;
   width: 100%;
@@ -592,16 +688,23 @@ img {
   border-radius: 2px;
   margin: 0em auto 0em auto;
 }
+
 /* ============================================================
    Lightbox
    ============================================================ */
-.main img, .content img, .gallery img {
+.main img,
+.content img,
+.gallery img {
   cursor: zoom-in;
   transition: opacity 0.2s ease;
 }
-.main img:hover, .content img:hover, .gallery img:hover {
+
+.main img:hover,
+.content img:hover,
+.gallery img:hover {
   opacity: 0.9;
 }
+
 .lightbox-overlay {
   position: fixed;
   top: 0;
@@ -619,28 +722,33 @@ img {
   transition: opacity 0.3s ease, visibility 0.3s ease;
   cursor: zoom-out;
 }
+
 .lightbox-overlay.active {
   opacity: 1;
   visibility: visible;
 }
+
 .lightbox-image {
   max-width: 90vw;
   max-height: 90vh;
   object-fit: contain;
   border-radius: 4px;
-  box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
   cursor: zoom-out;
 }
+
 .main a img,
 .content a img,
 .gallery a img {
   cursor: pointer;
 }
+
 .main a img:hover,
 .content a img:hover,
 .gallery a img:hover {
   opacity: 1;
 }
+
 /**********************
  * Footer
  *********************/
@@ -656,6 +764,7 @@ img {
   font-size: 13px;
   line-height: 20px;
 }
+
 /**********************
  * Categorias de Notas
  *********************/
@@ -668,79 +777,96 @@ img {
   color: var(--foreground);
   transition: background-color 0.2s;
 }
+
 .enhanced-link:hover {
   background-color: #f5f5f5;
 }
+
 .link-favicon {
   width: 16px;
   height: 16px;
   margin-right: 10px;
 }
+
 .link-title {
   font-size: 14px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
 @keyframes fade {
   0% {
     opacity: 0.5;
   }
+
   50% {
     opacity: 1;
   }
+
   100% {
     opacity: 0.5;
   }
 }
+
 .enhanced-link.updating .link-title {
   animation: fade 1.5s infinite;
 }
+
 /**********************
  * Destaques em Notas
  *********************/
 .description {
   color: var(--foreground);
 }
+
 .controls {
   display: flex;
   gap: 1rem;
   margin-bottom: 1.5rem;
   flex-wrap: wrap;
 }
+
 .articles-container {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
 }
+
 .article-card {
   border: 3px solid var(--border);
   border-radius: 6px;
   overflow: hidden;
   transition: all 0.2s ease;
 }
+
 .article-card.hidden {
   display: none;
 }
+
 .article-content {
   padding: 1.25rem;
 }
+
 .article-header {
   margin-bottom: 1rem;
   display: flex;
   justify-content: space-between;
   align-items: baseline;
 }
+
 .article-date {
   color: var(--text-light);
   font-size: 0.85rem;
   display: none;
 }
+
 .article-title {
   font-weight: bold;
   margin-bottom: 0rem;
   color: var(--foreground);
 }
+
 .article-tags {
   font-family: "Merriweather", serif;
   font-weight: normal;
@@ -749,43 +875,54 @@ img {
   text-transform: uppercase;
   margin-bottom: 1rem;
 }
+
 .article-tags span:not(:last-child)::after {
   content: " | ";
   margin: 0 0.3em;
 }
+
 .article-card.highlighted {
   border-left: 4px solid var(--accent);
   background-color: var(--highlight);
 }
+
 .highlights-container {
   max-height: 300px;
   overflow-y: auto;
   padding-right: 0.5rem;
 }
+
 .highlight {
   margin-bottom: 1rem;
   padding: 0.75rem;
   border-radius: 4px;
   position: relative;
 }
+
 .highlight:last-child {
   margin-bottom: 0;
 }
+
 .highlight.yellow {
   background-color: var(--yellow);
 }
+
 .highlight.pink {
   background-color: var(--pink);
 }
+
 .highlight.blue {
   background-color: var(--blue);
 }
+
 .highlight.green {
   background-color: var(--green);
 }
+
 .highlight-text {
   margin-bottom: 0.5rem;
 }
+
 .highlight-note {
   font-size: 1rem;
   padding: 0.5rem;
@@ -794,48 +931,59 @@ img {
   margin-top: 0.5rem;
   border-left: 2px solid var(--border);
 }
+
 .article-link {
   display: inline-block;
   margin-top: 1rem;
   color: var(--accent);
   text-decoration: none;
 }
+
 .article-link:hover {
   text-decoration: underline;
 }
+
 .empty-state {
   text-align: center;
   padding: 2rem;
   color: var(--text-light);
   grid-column: 1 / -1;
 }
+
 .highlights-container::-webkit-scrollbar {
   width: 8px;
 }
+
 .highlights-container::-webkit-scrollbar-track {
   background: #f1f1f1;
   border-radius: 0px;
 }
+
 .highlights-container::-webkit-scrollbar-thumb {
   background: white;
   border-radius: 0px;
   border: 1px solid #e0e0e0;
 }
+
 .highlights-container::-webkit-scrollbar-thumb:hover {
   background: #f5f5f5;
 }
+
 @media (max-width: 600px) {
   body {
     padding: 1rem;
   }
+
   .controls {
     flex-direction: column;
     gap: 0.75rem;
   }
+
   .search-container {
     min-width: 100%;
   }
 }
+
 /**********************
  * Anotações
  *********************/
@@ -843,31 +991,38 @@ img {
   position: relative;
   display: inline;
 }
+
 .footnote-ref {
   cursor: pointer;
   text-decoration: none;
   white-space: nowrap;
 }
+
 .footnote-number {
   font-weight: bold;
   transition: color 0.2s ease;
 }
+
 .footnote-ref sup {
   font-size: 0.7em;
   margin-left: 0px;
 }
+
 .footnote-text {
   display: none;
+  box-sizing: border-box;
   width: 100%;
   padding: 12px;
-  margin: 0 0;
+  margin: 0.75em 0;
   background: #f8f8f8;
   border-left: 3px solid currentColor;
   border-radius: 0 4px 4px 0;
 }
+
 .expanding-footnote.active .footnote-text {
   display: block;
 }
+
 .toggle-btn {
   display: inline-block;
   margin-left: 3px;
@@ -876,10 +1031,12 @@ img {
   cursor: pointer;
   transition: color 0.2s ease;
 }
+
 .footnote-ref:hover .footnote-number,
 .footnote-ref:hover .toggle-btn {
   opacity: 0.8;
 }
+
 /**********************
  * Jardim Digital
  *********************/
@@ -891,14 +1048,17 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
+
 .post-date-sep {
   color: var(--text-light);
   margin: 0 0.4rem;
   opacity: 0.45;
 }
+
 .post-date-updated {
   font-style: italic;
 }
+
 .post-status {
   display: inline-flex;
   align-items: center;
@@ -915,16 +1075,19 @@ img {
   margin-left: 0.6rem;
   vertical-align: middle;
 }
+
 .post-status.growing {
   color: #b07a1a;
   border-color: #e0b060;
   background: #fffbf0;
 }
+
 .post-status.seedling {
   color: #4a8a3a;
   border-color: #8ac07a;
   background: #f4fbf0;
 }
+
 .post-footer {
   max-width: var(--content-width);
   margin: 2.5rem auto 0;
@@ -936,6 +1099,7 @@ img {
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 .like-btn {
   display: inline-flex;
   align-items: center;
@@ -949,26 +1113,32 @@ img {
   font-family: "Rubik", sans-serif;
   transition: color 0.15s;
 }
+
 .like-btn:hover {
   color: var(--accent);
   text-decoration: none;
 }
+
 .like-btn.liked {
   color: var(--accent);
 }
+
 .like-icon {
   font-size: 1.2rem;
   line-height: 1;
   transition: transform 0.15s;
 }
+
 .like-btn:active .like-icon {
   transform: scale(1.3);
 }
+
 .like-count {
   font-size: var(--font-size-m);
   font-weight: bold;
   line-height: 1;
 }
+
 .post-email {
   font-family: "Merriweather", serif;
   font-size: var(--font-size-s);
@@ -979,6 +1149,7 @@ img {
   text-align: right;
   line-height: 1.7;
 }
+
 .post-email a {
   font-family: inherit;
   font-size: inherit;
@@ -989,9 +1160,11 @@ img {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
 .post-email a:hover {
   color: var(--accent);
 }
+
 .gd-footer {
   max-width: var(--content-width);
   margin: 2.5rem auto 0;
@@ -1001,11 +1174,13 @@ img {
   flex-direction: column;
   gap: 2rem;
 }
+
 .gd-section {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
 }
+
 .gd-label {
   font-family: "Merriweather", serif;
   font-size: var(--font-size-s);
@@ -1015,11 +1190,13 @@ img {
   letter-spacing: 0.06em;
   margin-bottom: 0.2rem;
 }
+
 .gd-nodes {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
 }
+
 .gd-node {
   display: flex;
   align-items: baseline;
@@ -1029,24 +1206,29 @@ img {
   font-family: "Rubik", sans-serif;
   line-height: 1.5;
 }
+
 .gd-node:hover {
   text-decoration: underline;
 }
+
 .gd-node-title {
   font-size: var(--font-size-m);
   font-weight: bold;
 }
+
 .gd-node-meta {
   display: flex;
   align-items: center;
   gap: 0.4rem;
   flex-shrink: 0;
 }
+
 .gd-backlinks {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
 }
+
 .gd-backlink {
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-m);
@@ -1058,19 +1240,23 @@ img {
   color: var(--foreground);
   line-height: 1.5;
 }
+
 .gd-backlink:hover {
   text-decoration: underline;
 }
+
 .gd-backlink-arrow {
   font-size: var(--font-size-s);
   color: var(--text-light);
   flex-shrink: 0;
 }
+
 .gd-related {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
 }
+
 .gd-related-post {
   font-family: "Rubik", sans-serif;
   font-size: var(--font-size-m);
@@ -1082,18 +1268,22 @@ img {
   color: var(--foreground);
   line-height: 1.5;
 }
+
 .gd-related-post:hover {
   text-decoration: underline;
 }
+
 .gd-related-title {
   flex: 1;
 }
+
 .gd-related-tags {
   display: flex;
   gap: 0.3rem;
   flex-shrink: 0;
   flex-wrap: wrap;
 }
+
 .gd-tag {
   font-family: "Merriweather", serif;
   font-size: var(--font-size-s);
@@ -1107,40 +1297,56 @@ img {
   border-radius: 4px;
   transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
+
 .gd-tag:hover {
   border-color: var(--foreground);
   background: var(--foreground);
   color: var(--background);
   text-decoration: none;
 }
+
 .gd-status {
   font-size: 0.8rem;
   line-height: 1;
 }
+
 .sem-estilo,
 .sem-estilo * {
   all: unset;
 }
+
 .sem-estilo hw-card {
   border: none !important;
   box-shadow: none !important;
 }
+
 .sem-estilo hw-search {
   margin-bottom: 10px !important;
 }
+
 @media (max-width: 600px) {
   .post-footer {
     flex-direction: column;
     align-items: flex-start;
   }
+
   .post-email {
     text-align: left;
   }
+
   .gd-node,
   .gd-related-post {
     flex-wrap: wrap;
   }
 }
+
+body *:not(figcaption):not(figcaption *) {
+  text-align: left;
+  hyphens: none;
+  -webkit-hyphens: none;
+  -moz-hyphens: none;
+}
+
 /* ============================================================
    Ajustes da Home
    ============================================================ */
@@ -1150,6 +1356,7 @@ body.home-page {
   margin: 0;
   padding: 0;
 }
+
 /* Posicionamento do Vídeo de fundo na Home */
 #bg-video {
   position: fixed;
@@ -1157,27 +1364,32 @@ body.home-page {
   left: 0;
   width: 100vw;
   height: 100vh;
-  object-fit: cover; /* Garante que preencha toda a tela sem deixar bordas */
+  object-fit: cover;
+  /* Garante que preencha toda a tela sem deixar bordas */
   z-index: -100;
   pointer-events: none;
   opacity: 1;
   margin: 0 !important;
   padding: 0 !important;
 }
+
 /* Garante que os textos e o conteúdo da home fiquem acima do GIF */
 body.home-page .main,
 body.home-page .footer {
   position: relative;
   z-index: 10;
 }
+
 /* ============================================================
    Logo e Navegação (Valem para TODAS as páginas)
    ============================================================ */
 /* Logo fixado no Canto Superior Esquerdo */
 /* Logo em texto (estilo igual ao Menu) fixado no Canto Superior Esquerdo */
 #logo {
-  all: unset; /* Limpa qualquer estilo padrão de link */
-  position: fixed; /* Traz a posição fixa de volta (o unset apaga ela) */
+  all: unset;
+  /* Limpa qualquer estilo padrão de link */
+  position: fixed;
+  /* Traz a posição fixa de volta (o unset apaga ela) */
   top: 20px;
   left: 20px;
   z-index: 105;
@@ -1191,11 +1403,13 @@ body.home-page .footer {
   display: inline-block;
   transition: all 0.2s ease;
 }
+
 /* Efeito Hover do logo */
 #logo:hover {
   background-color: var(--foreground);
   color: var(--background);
 }
+
 /* Navegação Fixa - Canto Superior Direito */
 .top-nav {
   position: fixed;
@@ -1208,6 +1422,7 @@ body.home-page .footer {
   gap: 12px;
   z-index: 105;
 }
+
 /* Estilo minimalista dos botões do topo */
 .top-nav button {
   all: unset;
@@ -1222,37 +1437,47 @@ body.home-page .footer {
   border-radius: 0;
   transition: all 0.2s ease;
 }
+
 /* Efeito Hover dos botões minimalistas */
 .top-nav button:hover {
   background-color: var(--foreground);
   color: var(--background);
 }
+
 /* ============================================================
    Ajustes Responsivos para o Logo e o Menu (Mobile)
    ============================================================ */
 @media (max-width: 768px) {
+
   /* Volta o logo para o centro e permite que ele role com a página */
   #logo {
     position: relative;
     top: 0;
     left: 0;
-    margin: 10px auto 20px auto !important; /* Centraliza na tela */
-    display: table; /* Mantém o fundo preto grudadinho na palavra */
+    margin: 10px auto 20px auto !important;
+    /* Centraliza na tela */
+    display: table;
+    /* Mantém o fundo preto grudadinho na palavra */
   }
+
   /* Centraliza a navegação abaixo do logo */
   .top-nav {
     position: relative;
     top: 0;
     right: 0;
-    justify-content: center; /* Centraliza os botões */
+    justify-content: left;
+    /* Centraliza os botões */
     width: 100%;
     margin-bottom: 30px;
   }
+
   /* Diminui levemente a fonte dos botões para encaixar melhor no celular */
   .top-nav button {
     font-size: 14px;
-    padding: 4px; /* Aumentamos 2px para o toque do dedo ser mais fácil */
+    padding: 4px;
+    /* Aumentamos 2px para o toque do dedo ser mais fácil */
   }
+
   /* Compensa o espaço da apresentação central para não colar no menu */
   .main {
     padding-top: 10px;
